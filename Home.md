@@ -3,29 +3,29 @@ Welcome to the vmware wiki!
 I don't have a lot of time right now but I'll summarize what this project does.
 The script will deploy an entire vSphere 6.0 installation which includes:
 Functionality:
-   1. Deploy multiple vcsa from ovf.
-	  a. Deployments can be any supported e.g. PSC, vCenter, Stand alone, Combined, etc.
-	  b. Can be deployed to different networks and different hosts.
-	  c. Supports different disk modes e.g. thin, thick, thick eager zero.
-   2. Configurations
-	  a. Join to a windows domain.
-	  b. Set windows domain as primary identity source.
-	  c. Add windows group as Administrative group to PSC.
-	  d. Create Datacenters.
-	  e. Create Folders.
-	  f. Create Roles.
-	  g. Create Permissions.
-	  h. Create vdSwitches.
-	  i. Create Port Groups/VLANs
-	  j. Create OS customizations.
-	  k. Create and Replace Certs from an external windows CA for:
-		 i.   VCSA Machine Cert.
-		 ii.  vmdir Cert.
-		 iii. Solution User Certs.
-	  i. Configure Services for Autdeploy, Network Dump, and TFTP.
-	  j. Add licenses and assign licenses.
-	  k. Import VMHost Profile.
-	  l. Configure Autodeploy Rules.
+   - Deploy multiple vcsa from ovf.
+     * Deployments can be any supported e.g. PSC, vCenter, Stand alone, Combined, etc.
+     * Can be deployed to different networks and different hosts.
+     * Supports different disk modes e.g. thin, thick, thick eager zero.
+   - Configurations
+   * Join to a windows domain.
+   * Set windows domain as primary identity source.
+   * Add windows group as Administrative group to PSC.
+   * Create Datacenters.
+   * Create Folders.
+   * Create Roles.
+   * Create Permissions.
+   * Create vdSwitches.
+   * Create Port Groups/VLANs
+   * Create OS customizations.
+   * Create and Replace Certs from an external windows CA for:
+     * VCSA Machine Cert.
+     * vmdir Cert.
+     * Solution User Certs.
+   * Configure Services for Autdeploy, Network Dump, and TFTP.
+   * Add licenses and assign licenses.
+   * Import VMHost Profile.
+   * Configure Autodeploy Rules.
 	  
 	To be done:
 	1. Resolve correctly closing Excel so that it does not stay in memory.
