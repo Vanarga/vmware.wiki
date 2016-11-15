@@ -28,6 +28,7 @@ Functionality:
    * Configure Autodeploy Rules.
 	  
 To be done:
+- Create a usable test vsphere-config.xlsx file.
 - Resolve correctly closing Excel so that it does not stay in memory.
 - Reconfigure different types of vdswitch creation for full flexibility.
 - Test and add functionality for multi part certificate replacement.
@@ -36,6 +37,7 @@ To be done:
 - Test various other configurations of deployment.
 - Add prompt for credentials instead of reading from Excel?
 - Test Autodeploy that is configured by the script.
+- Fix Change Root Password on VMHost Profile - currently not working.
 
 Requirements
 Programs:
@@ -47,7 +49,7 @@ Programs:
 		
 Other:
 - The Certificate templates for VMWare must be created on the Windows CA before running the script.
-- vsphere-config.xlsx file.
+- vsphere-config.xlsx file. <NOTE: This file is currently just a dummy file. I have not yet tested it on the script>
 - vmware-vcsa file from the vcsa iso.
-- DNS entries for the vcsas must be added before runing the script.
+- DNS entries for the vcsas must be added before running the script.
 - An exported profile or the profile I've added to the repository. (only needed if you want to configure autodeploy).
