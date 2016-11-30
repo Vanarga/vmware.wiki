@@ -45,7 +45,7 @@ Programs:
 - Ovftool 4.0.1
 - Excel 2010+
 - Powershell 3+
-- PowerCli 5.8+
+- PowerCli 5.8+ (PowerCli 6.5 is required for vSphere 6.5 deployment).
 		
 Other:
 - The Certificate templates for VMWare must be created on the Windows CA before running the script.
