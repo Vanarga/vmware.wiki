@@ -41,8 +41,8 @@ To be done:
 
 Requirements
 Programs:
-- OpenSSL 1.0.2h x64 - C:\OpenSSL-Win64
-- Ovftool 4.0.1
+- Win64 OpenSSL v1.1.0c Light - C:\OpenSSL-Win64 - http://slproweb.com/products/Win32OpenSSL.html
+- Ovftool 4.2
 - Excel 2010+
 - Powershell 3+
 - PowerCli 5.8+ (PowerCli 6.5 is required for vSphere 6.5 deployment).
