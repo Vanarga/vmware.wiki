@@ -53,3 +53,7 @@ Other:
 - vmware-vcsa file from the vcsa iso.
 - DNS entries for the vcsas must be added before running the script.
 - An exported profile or the profile I've added to the repository. (only needed if you want to configure autodeploy).
+
+vdswitches in the Excel Sheet.
+The switches are labeled 1.0 - 9.9, however it is possible to use 0.0 - 9.9 which would allow for 100 vdswitches using this numbering scheme per vCenter.
+on the vlan tab the number column's first two numbers from the left represent the vdswitch and the last two numbers the portgroup for that vdswitch. For example vlan number 1.0.2.1 would represent vdswitch 1.0 port group 2.1 allowing for 100 port groups per vdswitch per vcenter. This is not a limitation of the script of vCenter, its just a scheme I came up with that I thought would be useful to share.
