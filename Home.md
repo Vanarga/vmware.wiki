@@ -22,7 +22,8 @@ Functionality:
      * VCSA Machine Cert.
      * vmdir Cert.
      * Solution User Certs.
-   * Configure Services for Autdeploy, Network Dump, and TFTP.
+     * VAMI Cert.
+   * Configure Services for Autodeploy, Network Dump, and TFTP.
    * Add licenses and assign licenses.
    * Import VMHost Profile.
    * Configure Autodeploy Rules.
@@ -38,6 +39,7 @@ To be done:
 - Add prompt for credentials instead of reading from Excel?
 - Test Autodeploy that is configured by the script.
 - Fix Change Root Password on VMHost Profile - currently not working.
+- Add ability to load add-ons in to vcenter and register them, e.g. Onyx.
 
 Requirements
 Programs:
