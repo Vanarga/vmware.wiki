@@ -2,6 +2,13 @@ Welcome to the vmware wiki!
 
 I don't have a lot of time right now but I'll summarize what this project does.
 The script will deploy an entire vSphere 6.0 or 6.5 installation which includes:
+
+***
+
+**Important Note:** A couple of the methods I use to configure the PSC/vCenter are not supported by VMWare. Please take this in to account if you are going to use this for a Production Deployment.
+
+***
+
 Functionality:
    - Deploy multiple vcsa from ovf.
      * Deployments can be any supported e.g. PSC, vCenter, Stand alone, Combined, etc.
