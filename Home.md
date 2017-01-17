@@ -5,7 +5,7 @@ The script will deploy an entire vSphere 6.0 or 6.5 installation which includes:
 
 ***
 
-**Important Note:** A couple of the methods I use to configure the PSC/vCenter are not supported by VMWare. Please take this in to account if you are going to use this for a Production Deployment.
+**Important Note: A couple of the methods I use to configure the PSC/vCenter are not supported by VMWare. Please take this in to account if you are going to use this for a Production Deployment.**
 
 ***
 
