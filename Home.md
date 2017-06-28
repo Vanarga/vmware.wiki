@@ -46,7 +46,7 @@ To be done:
 - Add prompt for credentials instead of reading from Excel?
 - Test Autodeploy that is configured by the script. - Successfully tested!
 - Fix Change Root Password on VMHost Profile - currently not working.
-- Add ability to load add-ons in to vcenter and register them, e.g. Onyx.
+- Add ability to load add-ons in to vcenter and register them, e.g. Onyx. - Successful.
 
 Requirements
 Programs:
