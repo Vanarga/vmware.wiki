@@ -35,7 +35,7 @@ Functionality:
    * Import VMHost Profile.
    * Configure Autodeploy Rules.
 	  
-To be done:
+### To be done: ###
 - Create a usable test vsphere-config.xlsx file.
 - Resolve correctly closing Excel so that it does not stay in memory.
 - Reconfigure different types of vdswitch creation for full flexibility.
@@ -44,6 +44,8 @@ To be done:
 - Test VMCA certificate deployment.
 - Test various other configurations of deployment.
 - Add prompt for credentials instead of reading from Excel?
-- Test Autodeploy that is configured by the script. - Successfully tested!
 - Fix Change Root Password on VMHost Profile - currently not working.
+
+### Completed ###
+- Test Autodeploy that is configured by the script. - Successfully tested!
 - Add ability to load add-ons in to vcenter and register them, e.g. Onyx. - Successful.
