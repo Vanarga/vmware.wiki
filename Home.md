@@ -1,7 +1,7 @@
 Welcome to the vmware wiki!
 
 I don't have a lot of time right now but I'll summarize what this project does.
-The script will deploy an entire vSphere 6.0 or 6.5 installation which includes:
+The script will deploy an entire vSphere 6.5 installation which includes:
 
 ***
 
