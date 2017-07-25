@@ -25,7 +25,7 @@ The script has three phases it could execute:
   - Any Offline Bundle zip files for autodeploy specified in the excel sheet.
   - Exported Host Profile (needed if using autodeploy).
   - Any plugin files you intend the deployment to configure for you.
-  - ** The user account you are logged in with, needs permissions to mint certificates on the Certificate Authority **
+  - **The user account you are logged in with, needs permissions to mint certificates on the Certificate Authority**
   
 **Remains to be tested:**
   - Deployment as one node PSC + vCenter on one node.
