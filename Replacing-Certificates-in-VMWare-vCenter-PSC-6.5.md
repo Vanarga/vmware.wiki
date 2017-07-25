@@ -106,10 +106,10 @@
 		    12. vpxd-extension-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
 	  * Filter the returned list from step b. so that you only have the Solution Users for the local instance. e.g.
 	    + Output shoud look like - 
-				machine-51269036-21f5-4f9d-af67-c9f047b71bda
-				vsphere-webclient-51269036-21f5-4f9d-af67-c9f047b71bda
-				vpxd-51269036-21f5-4f9d-af67-c9f047b71bda
-				vpxd-extension-51269036-21f5-4f9d-af67-c9f047b71bda
+		   1. machine-51269036-21f5-4f9d-af67-c9f047b71bda
+		   2. vsphere-webclient-51269036-21f5-4f9d-af67-c9f047b71bda
+		   3. vpxd-51269036-21f5-4f9d-af67-c9f047b71bda
+		   4. vpxd-extension-51269036-21f5-4f9d-af67-c9f047b71bda
 	  * Update the vsphere-webclient Solution User -	echo <SSOAdminPassword> | /usr/lib/vmware-vmafd/bin/dir-cli service update --name vsphere-webclient-51269036-21f5-4f9d-af67-c9f047b71bd --cert /root/solutioncerts/vsphere-webclient.cer
 	  * Note: As of vSphere 6.5, the machine Solution Certificate no longer needs to be replaced. The VCSA will use the Non-Solution machine Certificate instead. 
 	  * Update the vpxd Solution User -	echo <SSOAdminPassword> | /usr/lib/vmware-vmafd/bin/dir-cli service update --name vpxd-51269036-21f5-4f9d-af67-c9f047b71bda --cert /root/solutioncerts/vpxd.cer"
