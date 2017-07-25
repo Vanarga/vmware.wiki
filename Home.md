@@ -9,11 +9,12 @@ The script will deploy an entire vSphere 6.5 installation which includes:
 
 ***
 
-Functionality:
+### Functionality: ###
    - Deploy multiple vcsa from ovf.
      * Deployments can be any supported e.g. PSC, vCenter, Stand alone, Combined, etc.
      * Can be deployed to different networks and different hosts.
      * Supports different disk modes e.g. thin, thick, thick eager zero.
+
    - Configurations
    * Join to a windows domain.
    * Set windows domain as primary identity source.
