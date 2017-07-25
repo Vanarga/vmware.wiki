@@ -92,18 +92,18 @@
 	     + Output shoud look like - 	51269036-21f5-4f9d-af67-c9f047b71bda
 	  * Get the VCSA Certificate list -	echo <SSOAdminPassword> | /usr/lib/vmware-vmafd/bin/dir-cli service list
 	     + Output should look like - 
-				1.		machine-5dfa392d-55c7-48f9-b1cc-3bc0775ac20a
-				2.		vsphere-webclient-5dfa392d-55c7-48f9-b1cc-3bc0775ac20a
-				3.		machine-c9cd20ec-438c-464b-bbef-2bec2fe0b7fb
-				4.		vsphere-webclient-c9cd20ec-438c-464b-bbef-2bec2fe0b7fb
-				5.		machine-51269036-21f5-4f9d-af67-c9f047b71bda
-				6.		vsphere-webclient-51269036-21f5-4f9d-af67-c9f047b71bda
-				7.		vpxd-51269036-21f5-4f9d-af67-c9f047b71bda
-				8.		vpxd-extension-51269036-21f5-4f9d-af67-c9f047b71bda
-				9.		machine-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
-				10.	vsphere-webclient-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
-				11.	vpxd-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
-				12.	vpxd-extension-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
+		    1. machine-5dfa392d-55c7-48f9-b1cc-3bc0775ac20a
+		    2. vsphere-webclient-5dfa392d-55c7-48f9-b1cc-3bc0775ac20a
+		    3. machine-c9cd20ec-438c-464b-bbef-2bec2fe0b7fb
+		    4. vsphere-webclient-c9cd20ec-438c-464b-bbef-2bec2fe0b7fb
+		    5. machine-51269036-21f5-4f9d-af67-c9f047b71bda
+		    6. vsphere-webclient-51269036-21f5-4f9d-af67-c9f047b71bda
+		    7. vpxd-51269036-21f5-4f9d-af67-c9f047b71bda
+		    8. vpxd-extension-51269036-21f5-4f9d-af67-c9f047b71bda
+		    9. machine-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
+		    10. vsphere-webclient-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
+		    11. vpxd-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
+		    12. vpxd-extension-95c3de0e-74fc-4bac-aa56-a37b793f4d9c
 	  * Filter the returned list from step b. so that you only have the Solution Users for the local instance. e.g.
 	    + Output shoud look like - 
 				machine-51269036-21f5-4f9d-af67-c9f047b71bda
