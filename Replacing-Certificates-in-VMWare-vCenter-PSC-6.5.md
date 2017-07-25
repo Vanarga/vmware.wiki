@@ -1,5 +1,3 @@
-Replacing certificates in vmware 6.5 vCenter and PSC.
-
 1. Create the VCSA Machine Certificate.
 	- Create the VCSA Machine Certificate CSR.
 	- Mint the VCSA Machine Certificate.
