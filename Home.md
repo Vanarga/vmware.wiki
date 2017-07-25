@@ -16,25 +16,25 @@ The script will deploy an entire vSphere 6.5 installation which includes:
      * Supports different disk modes e.g. thin, thick, thick eager zero.
 
    - Configurations
-   * Join to a windows domain.
-   * Set windows domain as primary identity source.
-   * Add windows group as Administrative group to PSC.
-   * Create Datacenters.
-   * Create Folders.
-   * Create Roles.
-   * Create Permissions.
-   * Create vdSwitches.
-   * Create Port Groups/VLANs
-   * Create OS customizations.
-   * Create and Replace Certs from an external windows CA for:
+     * Join to a windows domain.
+     * Set windows domain as primary identity source.
+     * Add windows group as Administrative group to PSC.
+     * Create Datacenters.
+     * Create Folders.
+     * Create Roles.
+     * Create Permissions.
+     * Create vdSwitches.
+     * Create Port Groups/VLANs
+     * Create OS customizations.
+     * Create and Replace Certs from an external windows CA for:
      * VCSA Machine Cert.
      * vmdir Cert.
      * Solution User Certs.
      * VAMI Cert.
-   * Configure Services for Autodeploy, Network Dump, and TFTP.
-   * Add licenses and assign licenses.
-   * Import VMHost Profile.
-   * Configure Autodeploy Rules.
+     * Configure Services for Autodeploy, Network Dump, and TFTP.
+     * Add licenses and assign licenses.
+     * Import VMHost Profile.
+     * Configure Autodeploy Rules.
 	  
 ### To be done: ###
 - Create a usable test vsphere-config.xlsx file.
