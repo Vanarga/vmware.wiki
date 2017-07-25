@@ -1,7 +1,7 @@
 * Create the VCSA Machine Certificate.
- 1. Create the VCSA Machine Certificate CSR.
- 1. Mint the VCSA Machine Certificate.
- 1. Create the Certificate files PEM File.
+  1. Create the VCSA Machine Certificate CSR.
+  1. Mint the VCSA Machine Certificate.
+  1. Create the Certificate files PEM File.
 
 
 II. Create the VCSA VMDIR Certificate.
