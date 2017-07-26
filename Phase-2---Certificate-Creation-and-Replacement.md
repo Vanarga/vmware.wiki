@@ -62,7 +62,7 @@ req_extensions = v3_req
 [ v3_req ]  
 basicConstraints = CA:FALSE  
 keyUsage = digitalSignature, keyEncipherment, nonRepudiation  
-subjectAltName = IP:<Node IP>,DNS:<FQDN>,DNS:<Hostname not FQDN>  
+subjectAltName = IP:/<Node IP/>,DNS:/<FQDN/>,DNS:/<Hostname not FQDN/>  
   
 [ req_distinguished_name ]  
 countryName = US  
