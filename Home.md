@@ -1,7 +1,6 @@
 # Welcome to the vSphere 6.5 Deployment wiki! #
 
-I don't have a lot of time right now but I'll summarize what this project does.
-The script will deploy an entire vSphere 6.5 installation which includes:
+7-25-2017: Finally had some time to update the wiki, which explains in some detail what this project does. The Phase 2 page, details how the script replaces all the vCenter Certificates with a Microsoft Certificate Authority without using the VMCA or the Certificate utility on the VCSA (my only complaint about the on board Certificate utility is that it does not accept command line parameters).
 
 ***
 
