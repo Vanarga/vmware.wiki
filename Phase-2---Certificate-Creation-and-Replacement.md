@@ -43,9 +43,9 @@ Submit a certificate request by using a base-64-encoded CMC or PKCS #10 file, or
 
 ## Create the Chain Certificate ##
 Open notepad and paste in the certificates in the following order.
-  - 2nd Intermediate Root certificate. <if it exists, otherwise skip to step 2>
-  - 1st Intermediate Root certificate.  <if it exists, otherwise skip to step 3>
-  - Root CA certificate.
+  1. 2nd Intermediate Root certificate. \<if it exists, otherwise skip to step 2\>
+  1. 1st Intermediate Root certificate. \<if it exists, otherwise skip to step 3\>
+  1. Root CA certificate.
 
 ## Create the CSR ##
 
