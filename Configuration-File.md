@@ -173,6 +173,7 @@ The vSphere config file contains the following tabs:
 | vDS Name | Name string of vdswitch |
 | Datacenter | All or Name string of Datacenter. | Multiple DCs can be entered comma separated. |
 | vCenter | All or FQDN of vCenter. | Multiple VCs can be entered comma separated. |
+| Version | Any major vSphere release version e.g. 5.5.0, 6.0.0, 6.5.0 |
   
 ## vlans ##
 | Field | Valid values | Notes |
