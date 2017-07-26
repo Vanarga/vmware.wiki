@@ -206,7 +206,7 @@ Copy the id_vsphere.pub file to the node.
   - Get the vpxd-extension Certificate key
        * `/usr/lib/vmware-vmafd/bin/vecs-cli entry getkey --store vpxd-extension --alias vpxd-extension --output /root/solutioncerts/vpxd-extension.key`
   - Update the EAM Solution Certificate
-       * `/usr/bin/python /usr/lib/vmware-vpx/scripts/updateExtensionCertInVC.py -e com.vmware.vim.eam -c /root/solutioncerts/vpxd-extension.crt -k /root/solutioncerts/vpxd-extension.key -s <hostname> -u administrator@<VCSA.SSODomainName> -p <SSOAdminPassword>`
+       * `/usr/bin/python /usr/lib/vmware-vpx/scripts/updateExtensionCertInVC.py -e com.vmware.vim.eam -c /root/solutioncerts/vpxd-extension.crt -k /root/solutioncerts/vpxd-extension.key -s <hostname> -u administrator@<SSODomainName> -p <SSOAdminPassword>`
   - Stop the vmware-eam service
        * `/usr/bin/service-control --stop vmware-eam`
   - Start the vmware-eam service
@@ -223,7 +223,7 @@ Copy the id_vsphere.pub file to the node.
 	  
   - Register new certificates with VMWare Lookup Service - KB2121701 and KB2121689  
 	  **Note:** In the command below, thumbprint is what you save in /root/ssl/thumbprint.txt above (the VC thumbprint) - SHA1 Fingerprint=86:72:05:D6:4D:15:C5:31:3A:83:3A:02:A4:79:0C:5F:FB:AF:EE:7A
-	  * `python /usr/lib/vmidentity/tools/scripts/ls_update_certs.py --url https://<hostname>/lookupservice/sdk --fingerprint <thumbprint> --certfile /root/ssl/new_machine.crt --user administrator@<VCSA.SSODomainName> --password <SSOAdminPassword>`
+	  * `python /usr/lib/vmidentity/tools/scripts/ls_update_certs.py --url https://<hostname>/lookupservice/sdk --fingerprint <thumbprint> --certfile /root/ssl/new_machine.crt --user administrator@<SSODomainName> --password <SSOAdminPassword>`
 	
 	- If the VCSA vCenter does not have an embedded PSC Register its Machine Certificate with the External PSC.
 	  * SCP the new vCenter machine certificate to the external PSC and register it with the VMWare Lookup Service via SSH.
