@@ -68,9 +68,9 @@ subjectAltName = IP:\<Node IP\>,DNS:\<FQDN\>,DNS:\<Hostname not FQDN\>
 countryName = US  
 stateOrProvinceName = WA  
 localityName = Seattle  
-0.organizationName = <Company Name>  
-organizationalUnitName = <Department Name>  
-commonName = <Node FQDN> or <Solution Cert e.g. machine + Node FQDN>  
+0.organizationName = \<Company Name\>  
+organizationalUnitName = \<Department Name\>  
+commonName = \<Node FQDN\> or \<Solution Cert e.g. machine + Node FQDN\>  
   
 ## Mint the Certificate ##
 `certreq.exe -submit -attrib CertificateTemplate:vSphere6.0 -config <fqdn of issuing certificate authority>\<Certification Authority Name> -f <CSR File Path> <Certificate File Path>`
