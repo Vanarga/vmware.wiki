@@ -1,4 +1,4 @@
-# Welcome to the vmware wiki! #
+# Welcome to the vSphere 6.5 Deployment wiki! #
 
 I don't have a lot of time right now but I'll summarize what this project does.
 The script will deploy an entire vSphere 6.5 installation which includes:
