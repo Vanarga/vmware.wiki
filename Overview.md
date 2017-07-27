@@ -1,5 +1,3 @@
-# Overview #
-
 The new vCenter 6.5 environment is deployed via a powershell/powercli script that reads an excel file with all the configurations necessary to create a vSphere environment fully configured.
 
 The script has three phases it could execute:
