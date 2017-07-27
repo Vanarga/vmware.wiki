@@ -222,8 +222,8 @@ Copy the id_vsphere.pub file to the node.
 	     + `/usr/lib/vmware-updatemgr/bin/updatemgr-util register-vc`
 	  
   - Register new certificates with VMWare Lookup Service - KB2121701 and KB2121689  
-	  **Note:** In the command below, thumbprint is the bold text part of what you save in /root/ssl/thumbprint.txt above (the VC thumbprint).
-          If the output is     `SHA1 Fingerprint=86:72:05:D6:4D:15:C5:31:3A:83:3A:02:A4:79:0C:5F:FB:AF:EE:7A`    
+	  **Note:** In the command below, thumbprint is the bold text part of what you save in /root/ssl/thumbprint.txt above (the VC thumbprint).    
+          If the output is `SHA1 Fingerprint=86:72:05:D6:4D:15:C5:31:3A:83:3A:02:A4:79:0C:5F:FB:AF:EE:7A`    
           Then the thumbprint is: **86:72:05:D6:4D:15:C5:31:3A:83:3A:02:A4:79:0C:5F:FB:AF:EE:7A**  
     * `python /usr/lib/vmidentity/tools/scripts/ls_update_certs.py --url https://<hostname>/lookupservice/sdk --fingerprint <thumbprint> --certfile /root/ssl/new_machine.crt --user administrator@<SSODomainName> --password <SSOAdminPassword>`
 	
