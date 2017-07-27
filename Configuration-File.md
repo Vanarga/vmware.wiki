@@ -1,4 +1,3 @@
-# Configuration File #
 Excel Configuration File (vsphere-config.xlsx)	- Needs to be in the script folder when the script is executed.
 The vSphere config file contains the following tabs:
 
