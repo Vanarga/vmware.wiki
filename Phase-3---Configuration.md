@@ -1,4 +1,3 @@
-# Phase 3 - Configuration #
 The configuration phase takes care of the following tasks:  
   
   - Join a Node (PSC/vCenter) to the Windows Domain.
