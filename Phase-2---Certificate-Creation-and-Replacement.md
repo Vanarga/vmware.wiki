@@ -1,5 +1,3 @@
-# Phase 2 - Certificate Creation and Replacement #
-  
 In phase 2, the script generates and replaces all the certificates for all the Nodes in the SSO domain. The process it goes through is detailed below. The Script automates everything starting at Creating the CSR. You still need to create the template manually.
   
 **All Certificates must be base-64 encoded. It should only contain the certificate, not a full chain.**
