@@ -147,6 +147,7 @@ The vSphere config file contains the following tabs:
 | network mode | static/dynamic| dynamic has not been tested. |
 | network family | ipv4/ipv6| ipv6 has not been tested. |
 | network prefix | valid prefix e.g. 24 |
+| jumbo frames | valid values TRUE/False |
 | ip | valid ipv4 address for node. |
 | gateway | valid ipv4 address of gateway. |
 | dns | valid ipv4 address of dns server. |
